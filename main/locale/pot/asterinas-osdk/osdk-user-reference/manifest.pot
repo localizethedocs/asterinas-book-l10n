@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The Asterinas Book\n"
-"POT-Creation-Date: 2026-11-03T16:23:39Z\n"
+"POT-Creation-Date: 2026-12-16T03:47:57Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -431,6 +431,9 @@ msgid ""
 "init_args = [\"sh\", \"-l\"]\n"
 "\n"
 "# Special options for testing\n"
+"[test.boot]\n"
+"kcmd_args = [\"earlycon\"]\n"
+"\n"
 "[test.qemu]\n"
 "args = \"$(./tools/qemu_args.sh test)\"\n"
 "\n"
@@ -505,11 +508,11 @@ msgid ""
 "```"
 msgstr ""
 
-#: src/osdk/reference/manifest.md:363
+#: src/osdk/reference/manifest.md:366
 msgid "Scheme"
 msgstr ""
 
-#: src/osdk/reference/manifest.md:365
+#: src/osdk/reference/manifest.md:368
 msgid ""
 "Scheme is an advanced feature that allows you to create multiple profiles "
 "for the same action (`build`, `run`, or `test`) under different scenarios "
@@ -517,32 +520,32 @@ msgid ""
 "configuration) and can be selected using the `--scheme` CLI argument."
 msgstr ""
 
-#: src/osdk/reference/manifest.md:370
+#: src/osdk/reference/manifest.md:373
 msgid ""
 "If a scheme `<s>` is selected for an action (such as `test`), the value of "
 "an unspecified but required configuration `key` will be determined by the "
 "following rules:"
 msgstr ""
 
-#: src/osdk/reference/manifest.md:373
+#: src/osdk/reference/manifest.md:376
 msgid ""
 "If the general config (`scheme.<s>.key`) exists for the selected scheme, use "
 "this value."
 msgstr ""
 
-#: src/osdk/reference/manifest.md:375
+#: src/osdk/reference/manifest.md:378
 msgid ""
 "Otherwise, if the default scheme has this configuration for the action "
 "(`test.key`), use this value."
 msgstr ""
 
-#: src/osdk/reference/manifest.md:377
+#: src/osdk/reference/manifest.md:380
 msgid ""
 "Otherwise, if the default scheme has this configuration (`key`), use this "
 "value."
 msgstr ""
 
-#: src/osdk/reference/manifest.md:380
+#: src/osdk/reference/manifest.md:383
 msgid ""
 "If the value is still not found, either the default value for the key will "
 "be used or an error will be thrown."
