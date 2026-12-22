@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The Asterinas Book\n"
-"POT-Creation-Date: 2026-11-03T16:23:39Z\n"
+"POT-Creation-Date: 2026-12-22T16:01:38Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -128,68 +128,61 @@ msgid ""
 "        // performed via the `UserMode` abstraction.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:121
-msgid ""
-"// The execute method returns when system\n"
-"            // calls or CPU exceptions occur or some\n"
-"            // events specified by the kernel occur.\n"
-msgstr ""
-
-#: src/ostd/a-100-line-kernel.md:126
+#: src/ostd/a-100-line-kernel.md:120
 msgid ""
 "// The CPU registers of the user space\n"
 "            // can be accessed and manipulated via\n"
 "            // the `UserContext` abstraction.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:137
+#: src/ostd/a-100-line-kernel.md:131
 msgid ""
 "// Kernel tasks are managed by OSTD,\n"
 "    // while scheduling algorithms for them can be\n"
 "    // determined by the users of OSTD.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:144
+#: src/ostd/a-100-line-kernel.md:138
 msgid ""
 "// The user-space CPU states can be initialized\n"
 "    // to arbitrary values via the `UserContext`\n"
 "    // abstraction.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:158
+#: src/ostd/a-100-line-kernel.md:152
 msgid "// Access the user-space CPU registers safely.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:163
+#: src/ostd/a-100-line-kernel.md:157
 msgid ""
 "// Copy data from the user space without\n"
 "                // unsafe pointer dereferencing.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:171
+#: src/ostd/a-100-line-kernel.md:165
 msgid "// Use the console for output safely.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:172
+#: src/ostd/a-100-line-kernel.md:166
 msgid "\"{}\""
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:173
+#: src/ostd/a-100-line-kernel.md:167
 msgid "// Manipulate the user-space CPU registers safely.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:181
+#: src/ostd/a-100-line-kernel.md:175
 msgid "\"../hello\""
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:181
+#: src/ostd/a-100-line-kernel.md:175
 msgid "// A statically-linked executable.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:182
+#: src/ostd/a-100-line-kernel.md:176
 msgid "// The mapping address for the executable.\n"
 msgstr ""
 
-#: src/ostd/a-100-line-kernel.md:183
+#: src/ostd/a-100-line-kernel.md:177
 msgid "// The entry point for the executable.\n"
 msgstr ""
