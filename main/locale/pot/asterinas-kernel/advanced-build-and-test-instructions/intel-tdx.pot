@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The Asterinas Book\n"
-"POT-Creation-Date: 2026-09-22T13:56:37Z\n"
+"POT-Creation-Date: 2026-12-29T16:45:53Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -108,10 +108,42 @@ msgid "If everything goes well, Asterinas is now up and running inside a TD."
 msgstr ""
 
 #: src/kernel/intel-tdx.md:82
-msgid "Using GDB to debug"
+msgid "Memory acceptance"
 msgstr ""
 
 #: src/kernel/intel-tdx.md:84
+msgid ""
+"By default, Asterinas accepts TDX private memory in lazy mode: it accepts "
+"memory for early-boot allocations immediately and other memory when it is "
+"first allocated."
+msgstr ""
+
+#: src/kernel/intel-tdx.md:88
+msgid ""
+"When configured to eager mode, Asterinas accepts all memory during boot, "
+"trading longer boot time for avoiding runtime acceptance latency."
+msgstr ""
+
+#: src/kernel/intel-tdx.md:91
+msgid "To select the policy explicitly:"
+msgstr ""
+
+#: src/kernel/intel-tdx.md:98
+msgid ""
+"These options pass `accept_memory=lazy` or `accept_memory=eager` on the "
+"kernel command line."
+msgstr ""
+
+#: src/kernel/intel-tdx.md:101
+msgid ""
+"`/proc/meminfo` reports remaining pending memory in the `Unaccepted` field."
+msgstr ""
+
+#: src/kernel/intel-tdx.md:103
+msgid "Using GDB to debug"
+msgstr ""
+
+#: src/kernel/intel-tdx.md:105
 msgid ""
 "A Trust Domain (TD) is debuggable if its `ATTRIBUTES.DEBUG` bit is 1. In "
 "this mode, the host VMM can use Intel TDX module functions to read and "
@@ -119,37 +151,37 @@ msgid ""
 "the TD is non-debuggable."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:89
+#: src/kernel/intel-tdx.md:110
 msgid "Start Asterinas in a GDB-enabled TD and wait for debugging connection:"
 msgstr ""
 
-#: src/kernel/intel-tdx.md:95
+#: src/kernel/intel-tdx.md:116
 msgid ""
 "Behind the scene, this command adds `debug=on` configuration to the QEMU "
 "parameters to enable TD debuggable mode."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:98
+#: src/kernel/intel-tdx.md:119
 msgid ""
 "The server will listen at the default address specified in `Makefile`, i.e., "
 "a local TCP port `:1234`."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:101
+#: src/kernel/intel-tdx.md:122
 msgid "Start a GDB client in another terminal:"
 msgstr ""
 
-#: src/kernel/intel-tdx.md:107
+#: src/kernel/intel-tdx.md:128
 msgid ""
 "Note that you must use hardware assisted breakpoints because KVM is enabled "
 "when debugging a TD."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:110
+#: src/kernel/intel-tdx.md:131
 msgid "About Intel TDX"
 msgstr ""
 
-#: src/kernel/intel-tdx.md:112
+#: src/kernel/intel-tdx.md:133
 msgid ""
 "Intel® Trust Domain Extensions (Intel® TDX) is Intel's newest confidential "
 "computing technology. This hardware-based trusted execution environment "
@@ -158,7 +190,7 @@ msgid ""
 "applications from unauthorized access."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:119
+#: src/kernel/intel-tdx.md:140
 msgid ""
 "A CPU-measured Intel TDX module enables Intel TDX. This software module runs "
 "in a new CPU Secure Arbitration Mode (SEAM) as a peer virtual machine "
@@ -167,14 +199,14 @@ msgid ""
 "space identified by the SEAM Range Register (SEAMRR)."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:127
+#: src/kernel/intel-tdx.md:148
 msgid ""
 "Intel TDX uses hardware extensions for managing and encrypting memory and "
 "protects both the confidentiality and integrity of the TD CPU state from non-"
 "SEAM mode."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:131
+#: src/kernel/intel-tdx.md:152
 msgid ""
 "Intel TDX uses architectural elements such as SEAM, a shared bit in Guest "
 "Physical Address (GPA), secure Extended Page Table (EPT), physical-address-"
@@ -182,15 +214,16 @@ msgid ""
 "and remote attestation."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:138
+#: src/kernel/intel-tdx.md:159
 msgid ""
 "Intel TDX ensures data integrity, confidentiality, and authenticity, which "
 "empowers engineers and tech professionals to create and maintain secure "
 "systems, enhancing trust in virtualized environments."
 msgstr ""
 
-#: src/kernel/intel-tdx.md:143
+#: src/kernel/intel-tdx.md:164
 msgid ""
-"For more information, please refer to [Intel TDX website](https://www.intel."
-"com/content/www/us/en/developer/tools/trust-domain-extensions/overview.html)."
+"For more information, please refer to [Intel TDX website](https://"
+"www.intel.com/content/www/us/en/developer/tools/trust-domain-extensions/"
+"overview.html)."
 msgstr ""

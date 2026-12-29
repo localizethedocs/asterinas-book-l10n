@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-15 18:29:24 +0800",
-      "hash" : "5b86e0fe3d03c020c0d80cb2f06a4184078aaf6a",
-      "title" : "Address review of SO_PROTOCOL support"
+      "date" : "2026-12-29 15:26:13 +0800",
+      "hash" : "bc0ae69cd57f22dac61cdbff9eccc4a80cb26847",
+      "title" : "Add volatile `fsync` support to overlayfs"
     }
   },
   "type" : "branch",

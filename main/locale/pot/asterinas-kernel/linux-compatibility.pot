@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The Asterinas Book\n"
-"POT-Creation-Date: 2026-09-22T13:56:37Z\n"
+"POT-Creation-Date: 2026-12-29T16:45:53Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -3693,91 +3693,95 @@ msgid "Ext2"
 msgstr ""
 
 #: src/kernel/linux-compatibility/index.md:378
-msgid "Procfs"
+msgid "Ext4"
 msgstr ""
 
 #: src/kernel/linux-compatibility/index.md:379
+msgid "Procfs"
+msgstr ""
+
+#: src/kernel/linux-compatibility/index.md:380
 msgid "Ramfs"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:381
+#: src/kernel/linux-compatibility/index.md:382
 msgid "Sockets"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:383
+#: src/kernel/linux-compatibility/index.md:384
 msgid "Here is the list of supported socket types:"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:384
+#: src/kernel/linux-compatibility/index.md:385
 msgid "TCP sockets over IPv4"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:385
+#: src/kernel/linux-compatibility/index.md:386
 msgid "UDP sockets over IPv4"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:386
+#: src/kernel/linux-compatibility/index.md:387
 msgid "Unix sockets"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:388
+#: src/kernel/linux-compatibility/index.md:389
 msgid "vDSO"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:390
+#: src/kernel/linux-compatibility/index.md:391
 msgid "Here is the list of supported symbols in vDSO:"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:391
+#: src/kernel/linux-compatibility/index.md:392
 msgid "`__vdso_clock_gettime`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:392
+#: src/kernel/linux-compatibility/index.md:393
 msgid "`__vdso_gettimeofday`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:393
+#: src/kernel/linux-compatibility/index.md:394
 msgid "`__vdso_time`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:395
+#: src/kernel/linux-compatibility/index.md:396
 msgid "Boot protocols"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:397
-msgid "Here is the list of supported boot protocols:"
-msgstr ""
-
 #: src/kernel/linux-compatibility/index.md:398
-msgid ""
-"[Multiboot](https://www.gnu.org/software/grub/manual/multiboot/multiboot."
-"html)"
+msgid "Here is the list of supported boot protocols:"
 msgstr ""
 
 #: src/kernel/linux-compatibility/index.md:399
 msgid ""
-"[Multiboot2](https://www.gnu.org/software/grub/manual/multiboot2/multiboot."
-"html)"
+"[Multiboot](https://www.gnu.org/software/grub/manual/multiboot/"
+"multiboot.html)"
 msgstr ""
 
 #: src/kernel/linux-compatibility/index.md:400
-msgid "[PVH](https://xenbits.xen.org/docs/unstable/misc/pvh.html)"
+msgid ""
+"[Multiboot2](https://www.gnu.org/software/grub/manual/multiboot2/"
+"multiboot.html)"
 msgstr ""
 
 #: src/kernel/linux-compatibility/index.md:401
+msgid "[PVH](https://xenbits.xen.org/docs/unstable/misc/pvh.html)"
+msgstr ""
+
+#: src/kernel/linux-compatibility/index.md:402
 msgid ""
 "[Linux 32-bit boot protocol](https://www.kernel.org/doc/html/v6.19/arch/x86/"
 "boot.html#bit-boot-protocol)"
 msgstr ""
 
-#: src/kernel/linux-compatibility/index.md:402
-msgid ""
-"[Linux EFI handover](https://www.kernel.org/doc/html/v6.19/arch/x86/boot."
-"html#efi-handover-protocol-deprecated)"
-msgstr ""
-
 #: src/kernel/linux-compatibility/index.md:403
 msgid ""
-"[PE/COFF entry point](https://www.kernel.org/doc/html/v6.19/arch/x86/boot."
-"html#pe-coff-entry-point)"
+"[Linux EFI handover](https://www.kernel.org/doc/html/v6.19/arch/x86/"
+"boot.html#efi-handover-protocol-deprecated)"
+msgstr ""
+
+#: src/kernel/linux-compatibility/index.md:404
+msgid ""
+"[PE/COFF entry point](https://www.kernel.org/doc/html/v6.19/arch/x86/"
+"boot.html#pe-coff-entry-point)"
 msgstr ""
