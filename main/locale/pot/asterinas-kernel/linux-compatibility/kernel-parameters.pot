@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The Asterinas Book\n"
-"POT-Creation-Date: 2026-09-22T13:56:37Z\n"
+"POT-Creation-Date: 2026-12-29T16:45:53Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -35,22 +35,22 @@ msgstr ""
 #: src/kernel/linux-compatibility/kernel-parameters.md:11
 #: src/kernel/linux-compatibility/kernel-parameters.md:27
 #: src/kernel/linux-compatibility/kernel-parameters.md:45
-#: src/kernel/linux-compatibility/kernel-parameters.md:58
-#: src/kernel/linux-compatibility/kernel-parameters.md:71
-#: src/kernel/linux-compatibility/kernel-parameters.md:85
-#: src/kernel/linux-compatibility/kernel-parameters.md:170
-#: src/kernel/linux-compatibility/kernel-parameters.md:203
+#: src/kernel/linux-compatibility/kernel-parameters.md:59
+#: src/kernel/linux-compatibility/kernel-parameters.md:72
+#: src/kernel/linux-compatibility/kernel-parameters.md:86
+#: src/kernel/linux-compatibility/kernel-parameters.md:171
+#: src/kernel/linux-compatibility/kernel-parameters.md:204
 msgid "Example:"
 msgstr ""
 
 #: src/kernel/linux-compatibility/kernel-parameters.md:16
 #: src/kernel/linux-compatibility/kernel-parameters.md:32
-#: src/kernel/linux-compatibility/kernel-parameters.md:63
-#: src/kernel/linux-compatibility/kernel-parameters.md:76
-#: src/kernel/linux-compatibility/kernel-parameters.md:90
-#: src/kernel/linux-compatibility/kernel-parameters.md:122
-#: src/kernel/linux-compatibility/kernel-parameters.md:175
-#: src/kernel/linux-compatibility/kernel-parameters.md:209
+#: src/kernel/linux-compatibility/kernel-parameters.md:64
+#: src/kernel/linux-compatibility/kernel-parameters.md:77
+#: src/kernel/linux-compatibility/kernel-parameters.md:91
+#: src/kernel/linux-compatibility/kernel-parameters.md:123
+#: src/kernel/linux-compatibility/kernel-parameters.md:176
+#: src/kernel/linux-compatibility/kernel-parameters.md:210
 msgid "Notes:"
 msgstr ""
 
@@ -102,10 +102,11 @@ msgid "Select the filesystem type used for the root filesystem."
 msgstr ""
 
 #: src/kernel/linux-compatibility/kernel-parameters.md:50
-#: src/kernel/linux-compatibility/kernel-parameters.md:101
-#: src/kernel/linux-compatibility/kernel-parameters.md:138
-#: src/kernel/linux-compatibility/kernel-parameters.md:153
+#: src/kernel/linux-compatibility/kernel-parameters.md:102
+#: src/kernel/linux-compatibility/kernel-parameters.md:139
+#: src/kernel/linux-compatibility/kernel-parameters.md:154
 #: src/kernel/linux-compatibility/kernel-parameters.md:221
+#: src/kernel/linux-compatibility/kernel-parameters.md:231
 msgid "Valid values:"
 msgstr ""
 
@@ -113,350 +114,372 @@ msgstr ""
 msgid "`ext2`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:53
+#: src/kernel/linux-compatibility/kernel-parameters.md:52
+msgid "`ext4`"
+msgstr ""
+
+#: src/kernel/linux-compatibility/kernel-parameters.md:54
 msgid "`ro`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:55
+#: src/kernel/linux-compatibility/kernel-parameters.md:56
 msgid ""
 "Mount the root filesystem read-only. This is the default when Asterinas "
 "mounts the root filesystem via `root`."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:64
-#: src/kernel/linux-compatibility/kernel-parameters.md:77
+#: src/kernel/linux-compatibility/kernel-parameters.md:65
+#: src/kernel/linux-compatibility/kernel-parameters.md:78
 msgid "This parameter has no effect when Asterinas boots from the initramfs."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:65
-#: src/kernel/linux-compatibility/kernel-parameters.md:79
+#: src/kernel/linux-compatibility/kernel-parameters.md:66
+#: src/kernel/linux-compatibility/kernel-parameters.md:80
 msgid "If both `ro` and `rw` are specified, the last one takes precedence."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:67
+#: src/kernel/linux-compatibility/kernel-parameters.md:68
 msgid "`rw`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:69
+#: src/kernel/linux-compatibility/kernel-parameters.md:70
 msgid "Mount the root filesystem read-write."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:78
+#: src/kernel/linux-compatibility/kernel-parameters.md:79
 msgid "`rw` overrides the default read-only root mount."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:81
+#: src/kernel/linux-compatibility/kernel-parameters.md:82
 msgid "`init`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:83
+#: src/kernel/linux-compatibility/kernel-parameters.md:84
 msgid ""
 "Run the specified executable as the first userspace process from the root "
 "filesystem."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:91
+#: src/kernel/linux-compatibility/kernel-parameters.md:92
 msgid ""
 "`init` is used only after Asterinas mounts the root filesystem via `root=`."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:92
+#: src/kernel/linux-compatibility/kernel-parameters.md:93
 msgid ""
 "If omitted, Asterinas tries `/sbin/init`, `/etc/init`, `/bin/init`, and `/"
 "bin/sh`, in that order."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:95
+#: src/kernel/linux-compatibility/kernel-parameters.md:96
 msgid "`console`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:97
+#: src/kernel/linux-compatibility/kernel-parameters.md:98
 msgid ""
 "Select console devices for kernel messages. This parameter may be specified "
 "multiple times. Kernel messages are delivered to each listed console."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:102
+#: src/kernel/linux-compatibility/kernel-parameters.md:103
 msgid "`tty0`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:103
+#: src/kernel/linux-compatibility/kernel-parameters.md:104
 msgid "`ttyS0`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:104
+#: src/kernel/linux-compatibility/kernel-parameters.md:105
 msgid "`hvc0`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:106
-#: src/kernel/linux-compatibility/kernel-parameters.md:128
-#: src/kernel/linux-compatibility/kernel-parameters.md:142
-#: src/kernel/linux-compatibility/kernel-parameters.md:157
-#: src/kernel/linux-compatibility/kernel-parameters.md:225
+#: src/kernel/linux-compatibility/kernel-parameters.md:107
+#: src/kernel/linux-compatibility/kernel-parameters.md:129
+#: src/kernel/linux-compatibility/kernel-parameters.md:143
+#: src/kernel/linux-compatibility/kernel-parameters.md:158
+#: src/kernel/linux-compatibility/kernel-parameters.md:235
 msgid "Examples:"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:112
+#: src/kernel/linux-compatibility/kernel-parameters.md:113
 msgid "`virtio_mmio.device`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:114
+#: src/kernel/linux-compatibility/kernel-parameters.md:115
 msgid ""
 "Register a VirtIO-MMIO device from the kernel command line. This parameter "
 "may be specified multiple times."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:117
+#: src/kernel/linux-compatibility/kernel-parameters.md:118
 msgid "Format:"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:123
+#: src/kernel/linux-compatibility/kernel-parameters.md:124
 msgid "`size` and `base` may be decimal or hexadecimal with a `0x` prefix."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:124
+#: src/kernel/linux-compatibility/kernel-parameters.md:125
 msgid "`size` may use `K`, `M`, `G`, or `T` suffixes."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:125
+#: src/kernel/linux-compatibility/kernel-parameters.md:126
 msgid "`irq` must be nonzero."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:126
+#: src/kernel/linux-compatibility/kernel-parameters.md:127
 msgid ""
 "The optional `id` field is accepted for Linux compatibility but ignored."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:134
+#: src/kernel/linux-compatibility/kernel-parameters.md:135
 msgid "`i8042.reset`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:136
+#: src/kernel/linux-compatibility/kernel-parameters.md:137
 msgid "Force the i8042 controller self-test during initialization."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:139
+#: src/kernel/linux-compatibility/kernel-parameters.md:140
 msgid "`1`, `on`, `yes`, `true` or no value — perform the controller self-test"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:140
+#: src/kernel/linux-compatibility/kernel-parameters.md:141
 msgid "`0`, `off`, `no`, `false` — skip the controller self-test (default)"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:149
+#: src/kernel/linux-compatibility/kernel-parameters.md:150
 msgid "`atkbd.reset`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:151
+#: src/kernel/linux-compatibility/kernel-parameters.md:152
 msgid ""
 "Override whether the AT keyboard reset is performed during initialization."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:154
+#: src/kernel/linux-compatibility/kernel-parameters.md:155
 msgid "`1`, `on`, `yes`, `true` or no value — send the keyboard reset command"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:155
+#: src/kernel/linux-compatibility/kernel-parameters.md:156
 msgid "`0`, `off`, `no`, `false` — skip the keyboard reset"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:164
+#: src/kernel/linux-compatibility/kernel-parameters.md:165
 msgid "`earlycon`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:166
+#: src/kernel/linux-compatibility/kernel-parameters.md:167
 msgid ""
 "Enable the early console to output logs during the early stages of system "
 "boot. The name follows Linux's `earlycon` parameter. Asterinas currently "
 "supports a simplified form."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:176
+#: src/kernel/linux-compatibility/kernel-parameters.md:177
 msgid "If omitted, the early console stays disabled."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:177
+#: src/kernel/linux-compatibility/kernel-parameters.md:178
 msgid ""
 "Only the bare `earlycon` token is supported; complex Linux forms such as "
 "`earlycon=uart8250,io,0x3f8,115200` are not supported yet."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:180
+#: src/kernel/linux-compatibility/kernel-parameters.md:181
 msgid "`loglevel`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:182
+#: src/kernel/linux-compatibility/kernel-parameters.md:183
 msgid ""
 "Control how verbose kernel log output is on the console. Set either a "
 "numeric value (`0` to `8`) or a lowercase level name."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:185
+#: src/kernel/linux-compatibility/kernel-parameters.md:186
 msgid ""
 "Each value acts as a cutoff: messages at that severity and all more urgent "
 "levels are printed. For example, `loglevel=4` shows emergencies through "
 "errors, but not warnings or routine info."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:188
+#: src/kernel/linux-compatibility/kernel-parameters.md:189
 msgid ""
 "This uses the same `0`–`8` scale as the Linux kernel `loglevel` parameter, "
 "with string aliases for convenience."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:191
+#: src/kernel/linux-compatibility/kernel-parameters.md:192
 msgid "Value"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:191
+#: src/kernel/linux-compatibility/kernel-parameters.md:192
 msgid "Name(s)"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:191
+#: src/kernel/linux-compatibility/kernel-parameters.md:192
 msgid "Messages shown"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:193
+#: src/kernel/linux-compatibility/kernel-parameters.md:194
 msgid "`0`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:193
+#: src/kernel/linux-compatibility/kernel-parameters.md:194
 msgid "`off`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:193
+#: src/kernel/linux-compatibility/kernel-parameters.md:194
 msgid "None"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:194
+#: src/kernel/linux-compatibility/kernel-parameters.md:195
 msgid "`1`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:194
+#: src/kernel/linux-compatibility/kernel-parameters.md:195
 msgid "`emerg`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:194
+#: src/kernel/linux-compatibility/kernel-parameters.md:195
 msgid "Emerg only"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:195
+#: src/kernel/linux-compatibility/kernel-parameters.md:196
 msgid "`2`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:195
+#: src/kernel/linux-compatibility/kernel-parameters.md:196
 msgid "`alert`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:195
+#: src/kernel/linux-compatibility/kernel-parameters.md:196
 msgid "Emerg through Alert"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:196
+#: src/kernel/linux-compatibility/kernel-parameters.md:197
 msgid "`3`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:196
+#: src/kernel/linux-compatibility/kernel-parameters.md:197
 msgid "`crit`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:196
+#: src/kernel/linux-compatibility/kernel-parameters.md:197
 msgid "Emerg through Crit"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:197
+#: src/kernel/linux-compatibility/kernel-parameters.md:198
 msgid "`4`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:197
+#: src/kernel/linux-compatibility/kernel-parameters.md:198
 msgid "`error`, `err`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:197
+#: src/kernel/linux-compatibility/kernel-parameters.md:198
 msgid "Emerg through Error"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:198
+#: src/kernel/linux-compatibility/kernel-parameters.md:199
 msgid "`5`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:198
+#: src/kernel/linux-compatibility/kernel-parameters.md:199
 msgid "`warning`, `warn`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:198
+#: src/kernel/linux-compatibility/kernel-parameters.md:199
 msgid "Emerg through Warning"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:199
+#: src/kernel/linux-compatibility/kernel-parameters.md:200
 msgid "`6`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:199
+#: src/kernel/linux-compatibility/kernel-parameters.md:200
 msgid "`notice`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:199
+#: src/kernel/linux-compatibility/kernel-parameters.md:200
 msgid "Emerg through Notice"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:200
+#: src/kernel/linux-compatibility/kernel-parameters.md:201
 msgid "`7`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:200
+#: src/kernel/linux-compatibility/kernel-parameters.md:201
 msgid "`info`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:200
+#: src/kernel/linux-compatibility/kernel-parameters.md:201
 msgid "Emerg through Info"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:201
+#: src/kernel/linux-compatibility/kernel-parameters.md:202
 msgid "`8`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:201
+#: src/kernel/linux-compatibility/kernel-parameters.md:202
 msgid "`debug`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:201
+#: src/kernel/linux-compatibility/kernel-parameters.md:202
 msgid "All levels (most verbose)"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:210
+#: src/kernel/linux-compatibility/kernel-parameters.md:211
 msgid "Level names are case-sensitive; use lowercase names."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:211
+#: src/kernel/linux-compatibility/kernel-parameters.md:212
 msgid "If omitted, the default is `8` (`debug`). Invalid values are ignored."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:212
+#: src/kernel/linux-compatibility/kernel-parameters.md:213
 msgid ""
 "Use `warn` for normal operation, `info`/`debug` when troubleshooting, and "
 "`error` or lower for a quieter console."
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:215
-msgid "Asterinas-specific"
+#: src/kernel/linux-compatibility/kernel-parameters.md:216
+msgid "`accept_memory`"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:217
-msgid "`i8042.exist`"
-msgstr ""
-
-#: src/kernel/linux-compatibility/kernel-parameters.md:219
-msgid "Override ACPI's indication of whether a PS/2 (i8042) controller exists."
+#: src/kernel/linux-compatibility/kernel-parameters.md:218
+msgid ""
+"Select the TDX private-memory acceptance policy. This parameter is supported "
+"on x86-64 with `cvm_guest` enabled."
 msgstr ""
 
 #: src/kernel/linux-compatibility/kernel-parameters.md:222
+msgid "`lazy` (default): accept memory when allocations require it."
+msgstr ""
+
+#: src/kernel/linux-compatibility/kernel-parameters.md:223
+msgid "`eager`: accept all memory during boot."
+msgstr ""
+
+#: src/kernel/linux-compatibility/kernel-parameters.md:225
+msgid "Asterinas-specific"
+msgstr ""
+
+#: src/kernel/linux-compatibility/kernel-parameters.md:227
+msgid "`i8042.exist`"
+msgstr ""
+
+#: src/kernel/linux-compatibility/kernel-parameters.md:229
+msgid "Override ACPI's indication of whether a PS/2 (i8042) controller exists."
+msgstr ""
+
+#: src/kernel/linux-compatibility/kernel-parameters.md:232
 msgid ""
 "`1`, `on`, `yes`, `true` or no value — treat the i8042 controller as present "
 "(force probing)"
 msgstr ""
 
-#: src/kernel/linux-compatibility/kernel-parameters.md:223
+#: src/kernel/linux-compatibility/kernel-parameters.md:233
 msgid ""
 "`0`, `off`, `no`, `false` — treat the i8042 controller as absent (skip "
 "probing)"
